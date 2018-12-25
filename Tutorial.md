@@ -51,6 +51,8 @@ You can debug your code with VS / your IDE. You have to:
   - VS Attach to Process 'ScriptCSharp.exe'
 
 ![Attach to Process](images/TutorialAttachToProcess.png)
+![Run Script TraversePackage from Browser](images/TutorialTraversePackage.png)
+![Results Script](images/TutorialTraversePackageResult.png)
 
 ## Glossary
 

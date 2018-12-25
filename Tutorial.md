@@ -7,11 +7,15 @@ This tutorial shows you how it works in a Visual Studio 2017 environment.
 ### VS
 
 - Project: ScriptCSharp
-  - References
+  - References (with copy to target)
     - Interop.EA
     - SparxSystems.Repository.dll
 
 ## EA
+
+The repository we work with:
+
+- ScriptDotNet.eap
 
 ## DEBUG
 
@@ -22,13 +26,12 @@ You can debug your code with VS / your IDE. You have to:
   - Attach VS to ScriptDotNet.eap
   - Debug
 
-
 ### Prerequisites
 
 - Ensure Project Debug Properties:
   - Start external program
     - C:\Program Files (x86)\Sparx Systems\EA\EA.exe 
-- Environment Variable 'EA_SCRIPT_HOME' set to debug bin folder
+- Environment Variable 'EA_SCRIPT_HOME' set to the debug\bin folder
   - SETX EA_SCRIPT_HOME c:\hoData\Development\GitHub\EnterpriseArchitect_ScriptDotNet\ScriptCSharp\bin\Debug\
   - Adapt and run ScriptCSharp\Scripts\SetEnvDebug.bat
   - Restart Visual Studio
@@ -37,6 +40,8 @@ You can debug your code with VS / your IDE. You have to:
 - EA: Output Windows
   - Portals, Windows, System Output or
   - Find Command 'Output'
+
+![Debug Settings](images/TutorialDebugSettings.png)
   
 ### DEBUG Session
 
@@ -61,4 +66,3 @@ You can debug your code with VS / your IDE. You have to:
 ## References
 
 - [EA Script Group Properties](https://sparxsystems.com/enterprise_architect_user_guide/14.0/automation/scripts_tab.html)
-

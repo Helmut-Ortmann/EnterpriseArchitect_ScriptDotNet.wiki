@@ -1,4 +1,5 @@
 * [Home](Home)
+  * [Features](Features) 
   * [Installation](Installation)
   * [Parts](Parts) 
   * [Tutorial](Tutorial)

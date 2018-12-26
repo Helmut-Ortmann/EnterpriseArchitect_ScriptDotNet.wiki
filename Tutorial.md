@@ -59,11 +59,11 @@ You can [debug](#debug-session) your code with VS / your IDE. You have to:
 - EA:  Follow instruction
   - VS Attach to Process 'ScriptCSharp.exe'
 
-#### Launch
-
-##### Attach VS 2017 to ScriptCSharp.exe
+#### Attach VS 2017 to ScriptCSharp.exe
 
 ![Attach to Process](images/TutorialAttachToProcess.png)
+
+#### Launch
 
 ##### Launch from Project Browser
 

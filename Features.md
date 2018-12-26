@@ -5,6 +5,7 @@ Features and Screenshots.
 ## Supported Languages
 
 * C#
+* Java is partly implemented
 * EA Vb Script
 
 ## EA Scripts

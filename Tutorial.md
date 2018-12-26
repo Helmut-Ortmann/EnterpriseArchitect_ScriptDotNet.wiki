@@ -19,7 +19,7 @@ The repository we work with:
 You can [debug](#debug-session) your code with VS / your IDE. You have to:
 
 - Build in DEBUG mode
-- Launch a Script, see [example](#examples) 
+- Launch a Script, see [Launch](#Launch)
 - After the Script reaches the Debug Dialog Box
   - Attach VS to ScriptDotNet.eap
   - Debug
@@ -59,11 +59,13 @@ You can [debug](#debug-session) your code with VS / your IDE. You have to:
 - EA:  Follow instruction
   - VS Attach to Process 'ScriptCSharp.exe'
 
-#### Attach VS 2017 to ScriptCSharp.exe
+#### Launch
+
+##### Attach VS 2017 to ScriptCSharp.exe
 
 ![Attach to Process](images/TutorialAttachToProcess.png)
 
-#### Launch from Project Browser
+##### Launch from Project Browser
 
 ![Run Script TraversePackage from Browser](images/TutorialTraversePackage.png)
 ![Results Script](images/TutorialTraversePackageResult.png)

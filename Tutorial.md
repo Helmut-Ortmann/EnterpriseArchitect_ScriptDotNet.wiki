@@ -1,15 +1,12 @@
 # Tutorial
 
-This tutorial shows you how it works in a Visual Studio 2017 environment.
+This tutorial shows you how C# Scripts called from EA VB Scripts are working. This tutorial assumes you are using Visual Studio 2017. You may use other IDEs.
 
 ## Installation
 
-### VS
+See [Installation](Installation)
 
-- Project: ScriptCSharp
-  - References (with copy to target)
-    - Interop.EA
-    - SparxSystems.Repository.dll
+
 
 ## EA
 
@@ -19,10 +16,11 @@ The repository we work with:
 
 ## DEBUG
 
-You can debug your code with VS / your IDE. You have to:
+You can [debug](#debug-session) your code with VS / your IDE. You have to:
 
 - Build in DEBUG mode
-- After ScriptDotNet.eap reaches Debug Dialog Box
+- Launch a Script, see [example](#examples) 
+- After the Script reaches the Debug Dialog Box
   - Attach VS to ScriptDotNet.eap
   - Debug
 
@@ -41,7 +39,13 @@ You can debug your code with VS / your IDE. You have to:
   - Portals, Windows, System Output or
   - Find Command 'Output'
 
+#### EA Debug settings
+
 ![Debug Settings](images/TutorialDebugSettings.png)
+
+#### EA Script Windows
+
+![VB Scripts](images/VbScriptsOverview.png)
   
 ### DEBUG Session
 
@@ -55,11 +59,16 @@ You can debug your code with VS / your IDE. You have to:
 - EA:  Follow instruction
   - VS Attach to Process 'ScriptCSharp.exe'
 
+#### Attach VS 2017 to ScriptCSharp.exe
+
 ![Attach to Process](images/TutorialAttachToProcess.png)
+
+#### Launch from Project Browser
+
 ![Run Script TraversePackage from Browser](images/TutorialTraversePackage.png)
 ![Results Script](images/TutorialTraversePackageResult.png)
 
-## Examples
+## Launch from Diagram
 
 ![ListDiagramElements](images/TutorialListDiagramElements.png)
 

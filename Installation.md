@@ -17,10 +17,13 @@ The *.exe to call from VB Script is then:
 
 ### Environment Variable
 
-The User Environment Variable 'EA_SCRIPT_HOME' points to the Scripts Folder.
+The User Environment Variable **'EA_SCRIPT_HOME'** points to the Scripts Folder.
 
 The script 'SetEnvProductive.bat' sets it to your productive environment.
 The script 'SetEnvDebug.bat' sety it to your debug environment
+
+Example:
+- c:\myWorkEnvironemnt\MyEaScripts\
 
 Remark:
 You have to restart after a change of the Environment Variable value the involved Windows processes:
@@ -51,7 +54,7 @@ You have to restart after a change of the Environment Variable value the involve
    - Path: your EA Installation
    - Properties:
      - Copy Local: true
-     - Embed Interop Types: False
+     - Embed Interop Types: false
 
 ![Add References](images/InstallationReferences.png)
 ![Reference property](images/InstallationProperty.png)

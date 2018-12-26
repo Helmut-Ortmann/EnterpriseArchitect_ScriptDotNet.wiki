@@ -2,6 +2,11 @@
 
 ScriptDotNet ships with the following parts:
 
+## EA
+
+- Example Repository
+  - ScriptDotNet.eap
+
 ## Projects
 
 ### ScriptCSharp
@@ -11,13 +16,12 @@ C# project to show how to implement scripting with C#.
 - Console Application, ScriptCSharp.exe
 - [Helper Scripts](#Scripts) (Install, Test, Set environemnt Variable)
 - Library for dll's
-- EA Repository ScriptDotNet.eap
 - [EA VB Scripts as examples](#ea-vb-scripts)
 
 #### Environment variable
 
 - EA_SCRIPT_HOME
-  - The directory of the C# Console Applications to handle your requests. 
+  - The directory of the C# Console Applications to handle your requests.
 
 #### Scripts
 

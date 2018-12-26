@@ -12,7 +12,13 @@ This tutorial shows you:
 
 See [Installation](Installation)
 
+### Quick start
 
+- Unzip EaScripts.zip to your Script folder (eg. c:\productive\MyEaScriptFolder\)
+- Set User Environment Variable
+  - EA_SCRIPT_HOME=c:\productive\MyEaScriptFolder\
+- Start EA Repository: ScriptDotNet.eap
+- [Launch Script](#Launch)  
 
 ## EA
 
@@ -70,6 +76,8 @@ You can [debug](#debug-session) your code with VS / your IDE. You have to:
 ![Attach to Process](images/TutorialAttachToProcess.png)
 
 #### Launch
+
+This description uses the delivered ScriptDotNet.eap Repository.
 
 ##### Launch from Project Browser
 

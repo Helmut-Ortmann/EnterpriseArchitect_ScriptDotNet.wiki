@@ -1,6 +1,12 @@
 # Tutorial
 
-This tutorial shows you how C# Scripts called from EA VB Scripts are working. This tutorial assumes you are using Visual Studio 2017. You may use other IDEs.
+This tutorial shows you:
+
+- How C# Scripts called from EA VB Scripts are working
+- How to develop your own C# scripts
+- The knowledge to use other languages like Java
+
+ This tutorial assumes you are using Visual Studio 2017. You may use other IDEs.
 
 ## Installation
 

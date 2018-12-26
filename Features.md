@@ -15,7 +15,7 @@ Examples exists for the following EA Script Groups.
 * Diagram Group
 * Normal Group
 * Project Browser Group
-* Search Group
+* Search Group (in preparation)
 
 ## TraversePackage
 

@@ -8,16 +8,16 @@ ScriptDotNet ships with the following parts:
 
 C# project to show how to implement scripting with C#.
 
-- Console Application
+- Console Application, ScriptCSharp.exe
 - Helper Scripts
-- Library
-- EA VB Scripts
+- Library for dll's
+- EA Repository ScriptDotNet.eap
+- EA VB Scripts as examples
 
 #### Environment variable
 
 - EA_SCRIPT_HOME
   - The directory of the C# Console Applications to handle your requests. 
-
 
 #### Scripts
 
@@ -29,6 +29,19 @@ Scripts to help you. If you want to use them you have to adapt them to your envi
 | Install.bat  | Installation of ScriptCSharp          |  no   |
 | SetEnvDebug.bat | Set the EA_SCRIPT_HOME environment variable to the DEBUG script folder | Folder path debug (\debug\bin\) |
 | SetEnvProductive.bat | Set the EA_SCRIPT_HOME environment variable to the productive script folder | Folder path productive (\release\bin\ or your installationfolder) |
+
+#### EA VB Scripts
+
+To give you a start:
+
+| Name                 | Group   | Function                                           |
+|---                   |---      |---                                                 |
+| ListDiagramElements  | Diagram | Example to run a Script from the Diagram Context    |
+| RunCommandVb         | Normal  | Script to include, calls ScriptCSharp.exe          |
+| RunCommandVbTest     | Normal  | Test RunCommandVb and the call of ScriptCSharp.exe |
+| Search               | Search  | Example to run a Script from the Search Context    |
+| TraversePackage      | Browser | Example to run a Script from the Browser Context    |
+
 
 ## Glossary
 

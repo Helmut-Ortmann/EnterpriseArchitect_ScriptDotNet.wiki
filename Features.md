@@ -2,9 +2,23 @@
 
 Features and Screenshots.
 
+## Supported Languages
+
+* C#
+* EA Vb Script
+
+## EA Scripts
+
+Examples exists for the following EA Script Groups.
+
+* Diagram Group
+* Normal Group
+* Project Browser Group
+* Search Group
+
 ## TraversePackage
 
-### Activate 
+### Activate
 
 ![Run Script TraversePackage from Browser](images/TutorialTraversePackage.png)
 
@@ -18,8 +32,8 @@ Features and Screenshots.
 
 ## Glossary
 
-- VS Visual Studio 2017
+* VS Visual Studio 2017
 
 ## References
 
-- [EA Script Group Properties](https://sparxsystems.com/enterprise_architect_user_guide/14.0/automation/scripts_tab.html)
+* [EA Script Group Properties](https://sparxsystems.com/enterprise_architect_user_guide/14.0/automation/scripts_tab.html)

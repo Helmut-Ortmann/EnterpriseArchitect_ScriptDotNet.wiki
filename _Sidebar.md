@@ -1,4 +1,5 @@
 * [Home](Home)
+  * [Adapt EA VB Script code](AdaptEaVbScript)
   * [Features](Features) 
   * [Installation](Installation)
   * [Parts](Parts) 

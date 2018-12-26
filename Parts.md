@@ -21,7 +21,7 @@ C# project to show how to implement scripting with C#.
 
 #### Scripts
 
-Scripts to help you. If you want to use them you have to adapt them to your environment.
+EaScriptDotNet delivers the followings Scripts to help you. If you want to use them, you may have to adapt them to your environment.
 
 | Name         | Function                              | Adapt |
 |---           | ----                                  | ----  |
@@ -32,16 +32,19 @@ Scripts to help you. If you want to use them you have to adapt them to your envi
 
 #### EA VB Scripts
 
+Remember: Take the EA-Template and add three or so lines of code and you have done integration or the so-called glue-code.
+
 To give you a start:
 
 | Name                 | Group   | Function                                           |
 |---                   |---      |---                                                 |
+| AutomationScripts.xml|         | xml file to import the Scripts into EA             |
 | ListDiagramElements  | Diagram | Example to run a Script from the Diagram Context    |
 | RunCommandVb         | Normal  | Script to include, calls ScriptCSharp.exe          |
 | RunCommandVbTest     | Normal  | Test RunCommandVb and the call of ScriptCSharp.exe |
-| Search               | Search  | Example to run a Script from the Search Context    |
 | TraversePackage      | Browser | Example to run a Script from the Browser Context    |
 
+![EA VB Scripts](images/VbScriptsOverview.png)
 
 ## Glossary
 

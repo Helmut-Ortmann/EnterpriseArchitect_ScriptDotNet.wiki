@@ -14,7 +14,7 @@ Here you find information to setup and use ScriptCSharp in an Visual Studio envi
    - Project Properties, Build Events, Edit Pre-build...
    - "$(SolutionDir)ScriptCSharp\Scripts\Install.bat" "$(SolutionDir)ScriptCSharp\bin\Release" "c:\temp\EaScripts"
 
-![Post-build event](InstallationPostBuildEvent.png)
+![Post-build event](images/InstallationPostBuildEvent.png)
 
 ## Glossary
 

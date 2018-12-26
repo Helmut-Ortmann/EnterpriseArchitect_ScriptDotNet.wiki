@@ -59,6 +59,10 @@ You can debug your code with VS / your IDE. You have to:
 ![Run Script TraversePackage from Browser](images/TutorialTraversePackage.png)
 ![Results Script](images/TutorialTraversePackageResult.png)
 
+## Examples
+
+![ListDiagramElements](images/TutorialListDiagramElements.png)
+
 ## Glossary
 
 - VS Visual Studio 2017

@@ -9,10 +9,10 @@ ScriptDotNet ships with the following parts:
 C# project to show how to implement scripting with C#.
 
 - Console Application, ScriptCSharp.exe
-- Helper Scripts
+- [Helper Scripts](#Scripts) (Install, Test, Set environemnt Variable)
 - Library for dll's
 - EA Repository ScriptDotNet.eap
-- EA VB Scripts as examples
+- [EA VB Scripts as examples](#ea-vb-scripts)
 
 #### Environment variable
 

@@ -5,11 +5,33 @@ Here you find information to setup and use ScriptCSharp in an Visual Studio envi
 - Setup Visual 2017
 - Setup EA
 
+## Deployment
+
+### Scripts Folder
+
+The place where the [Post-build](#post-build-event) event copies the *.exe and *.dll files and EA calls the C# Console Applications.
+
+The *.exe to call from VB Script is then:
+
+- %EA_SCRIPT_HOME%ScriptCSharp.exe or whatever the name is
+
+### Environment Variable
+
+The User Environment Variable 'EA_SCRIPT_HOME' points to the Scripts Folder.
+
+The script 'SetEnvProductive.bat' sets it to your productive environment.
+The script 'SetEnvDebug.bat' sety it to your debug environment
+
+Remark:
+You have to restart after a change of the Environment Variable value the involved Windows processes:
+
+- EA
+
 ## Procedure
 
 1. Install VS 2017
 2. Clone 'EnterpriseArchitect_ScriptDotNet'
-3. [Update References](#update-reference)
+3. [Update References](#update-references)
 4. Create your Script Library (e.g. c:\temp\EaScripts\)
 5. [Update Post-build event](#post-build-event), release for Script installation in productive environment
    - Project Properties, Build Events, Edit Pre-build...
@@ -35,6 +57,8 @@ Here you find information to setup and use ScriptCSharp in an Visual Studio envi
 ![Reference property](images/InstallationProperty.png)
 
 ### Post-build event
+
+The Post-build event copies the \bin\release\ to your Script 
 
 ![Post-build event](images/InstallationPostBuildEvent.png)
 

@@ -15,7 +15,15 @@ Just insert the line.
 
 ## Glue ScriptCSharp.exe
 
-V![Glue Code](images/VbScriptGlueCode.png)
+![Glue Code](images/VbScriptGlueCode.png)
+
+### Example
+
+```vbscript
+dim thePackage as EA.Package
+set thePackage = Repository.GetTreeSelectedObject()
+runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", thePackage.PackageGUID
+```
 
 ## Glossary
 

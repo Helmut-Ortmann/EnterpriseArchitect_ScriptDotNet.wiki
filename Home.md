@@ -40,6 +40,16 @@ switch (command) {  // Decide what to do
 1. [Installation](Installation)
 2. [Tutorial](Tutorial)
 
+## Participate & influence
+
+I appreciate your opinions and advice!
+
+You may want to participate:
+
+* Other Script languages like Java
+* New features
+* Your ideas
+
 ## References
 
 * [EA Community](https://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script), Use C#, Java, for your VB Scripting

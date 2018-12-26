@@ -30,7 +30,7 @@ You can [debug](#debug-session) your code with VS / your IDE. You have to:
   - Start external program
     - C:\Program Files (x86)\Sparx Systems\EA\EA.exe 
 - Environment Variable 'EA_SCRIPT_HOME' set to the debug\bin folder
-  - SETX EA_SCRIPT_HOME c:\hoData\Development\GitHub\EnterpriseArchitect_ScriptDotNet\ScriptCSharp\bin\Debug\
+  - SETX EA_SCRIPT_HOME c:\MyVsSolutionPath\ScriptCSharp\bin\Debug\
   - Adapt and run ScriptCSharp\Scripts\SetEnvDebug.bat
   - Restart Visual Studio
 - EA: Script Windows

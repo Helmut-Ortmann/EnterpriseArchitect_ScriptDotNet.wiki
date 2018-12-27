@@ -79,6 +79,11 @@ You can [debug](#debug-session) your code with VS / your IDE. You have to:
 
 This description uses the delivered ScriptDotNet.eap Repository.
 
+##### VB Script
+
+- runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "ListDiagramElements", currentDiagram.DiagramGUID
+- runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", thePackage.PackageGUID
+
 ##### Launch from Project Browser
 
 ![Run Script TraversePackage from Browser](images/TutorialTraversePackage.png)

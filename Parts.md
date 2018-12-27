@@ -23,6 +23,13 @@ C# project to show how to implement scripting with C#.
 - EA_SCRIPT_HOME
   - The directory of the C# Console Applications to handle your requests.
 
+#### CSharp code
+
+| Name               | Function                              |
+|---                 | ----                                  |
+| ProgramMain.cs     | Program Main  Main(string[] args)     |
+| ScriptCHarp.cs     | Doing the work                        |
+
 #### Scripts
 
 EaScriptDotNet delivers the followings Scripts to help you. If you want to use them, you may have to adapt them to your environment.
@@ -43,12 +50,33 @@ To give you a start:
 | Name                 | Group   | Function                                           |
 |---                   |---      |---                                                 |
 | AutomationScripts.xml|         | xml file to import the Scripts into EA             |
-| ListDiagramElements  | Diagram | Example to run a Script from the Diagram Context    |
-| RunCommandVb         | Normal  | Script to include, calls ScriptCSharp.exe          |
+| ListDiagramElements  | Diagram | Example to run a Script from the Diagram Context   |
+| RunCommandVb         | Normal  | Calls ScriptCSharp.exe for C#/Java                 |
 | RunCommandVbTest     | Normal  | Test RunCommandVb and the call of ScriptCSharp.exe |
-| TraversePackage      | Browser | Example to run a Script from the Browser Context    |
+| TraversePackage      | Browser | Example to run a Script from the Browser Context   |
 
 ![EA VB Scripts](images/VbScriptsOverview.png)
+
+##### RunCommandVb.vbs
+
+###### Parameter
+
+Typically the function to call in C#/Java has the following parameter:
+
+- TheScript
+  - C# ConsoleAplication.exe
+  - Java Folder with the Classes, here called baseFolder
+- eaClass Only Java, typically 'SparxSystems.RepositoryInterface'
+- Command (e.g. "Print", "Search",..)
+- guid    (the guid of an object to do something with)
+- par3    (free))
+
+###### Signature
+
+- C# 
+  - Function RunCommand(CommandExe, param1, param2, param3)
+- Java
+  - Function RunCommandJava(baseFolder, eaClass, param1, param2, param3)
 
 ## Glossary
 

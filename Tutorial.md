@@ -81,8 +81,12 @@ This description uses the delivered ScriptDotNet.eap Repository.
 
 ##### VB Script
 
-- runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "ListDiagramElements", currentDiagram.DiagramGUID
-- runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", thePackage.PackageGUID
+- Include ScriptCSharp
+  - !INC ScriptDotNet.RunCommandVb ' to include ScriptCSharp
+- Call CSharp
+  - runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "ListDiagramElements", currentDiagram.DiagramGUID ' Call
+  - runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", thePackage.PackageGUID         ' Call
+  - runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "ModelSearch" ' Call, everything is done in C#, contect item contains the row in ModelSearch
 
 ##### Launch from Project Browser
 

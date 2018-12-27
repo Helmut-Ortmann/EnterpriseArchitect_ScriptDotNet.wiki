@@ -55,6 +55,7 @@ You have to restart after a change of the Environment Variable value the involve
    - Properties:
      - Copy Local: true
      - Embed Interop Types: false
+4. References, Add References, Assemblies, System.Windows.Forms
 
 ![Add References](images/InstallationReferences.png)
 ![Reference property](images/InstallationProperty.png)

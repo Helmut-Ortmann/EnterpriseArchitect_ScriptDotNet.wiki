@@ -21,7 +21,7 @@ The additional effort: Three lines or so glue-code to connect to the C# Console 
 EA:  
 
 ```vbScript
-result = RunCommand(myScript.exe, "DoTask1", guid) ' vb script glue-code
+result = RunCommand(myScript.exe, "DoTask1", guid, "") ' vb script glue-code
 ```
 
 .NET:
@@ -44,6 +44,13 @@ Take the EA-Script Template and add three or so lines of code and you have done 
 Decide whether you pass the environment like guid ot type to C# or let C# do it.
 
 ![EA VB Scripts](images/VbScriptsOverview.png)
+
+You may condense this code section to (one line of EA VB Script code):
+
+```vbscript
+' Call C# "TraversePackage" and make everything there
+runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", "", ""
+```
 
 ## Try it
 

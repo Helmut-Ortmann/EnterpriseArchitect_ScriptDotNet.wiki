@@ -73,7 +73,7 @@ Typically the function to call in C#/Java has the following parameter:
 
 ###### Signature
 
-- C# 
+- C#
   - Function RunCommand(CommandExe, param1, param2, param3)
 - Java
   - Function RunCommandJava(baseFolder, eaClass, param1, param2, param3)

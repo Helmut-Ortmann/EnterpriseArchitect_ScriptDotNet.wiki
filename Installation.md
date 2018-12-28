@@ -46,6 +46,9 @@ You have to restart after a change of the Environment Variable value the involve
 
 ### Update References
 
+
+#### Project ScriptCSharp
+
 1. Project ScriptCSharp
 2. References, Add References
 3. Select, Edit
@@ -59,6 +62,16 @@ You have to restart after a change of the Environment Variable value the involve
 
 ![Add References](images/InstallationReferences.png)
 ![Reference property](images/InstallationProperty.png)
+
+#### Project ScriptCSharpLinq
+
+All of project ScriptCSharp and:
+
+- References, Add References, Browse, 
+  - ScriptCSharpLinq\Library\hoLinqToSql.dll
+- Nuget packages
+  - linq2db (2.6.1)
+  - MoreLinq (useful extensions LINQ)
 
 ### Post-build event
 

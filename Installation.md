@@ -1,9 +1,13 @@
 # Installation
 
+## Installation
+
 Here you find information to setup and use ScriptCSharp in an Visual Studio environment with your EA model. Other IDEs are working similare.
 
 - Setup Visual 2017
 - Setup EA
+- Environment Variables
+  - EA_SCRIPT_HOME Folder with all the C# *.dll, *.exe
 
 ## Deployment
 
@@ -23,6 +27,7 @@ The script 'SetEnvProductive.bat' sets it to your productive environment.
 The script 'SetEnvDebug.bat' sety it to your debug environment
 
 Example:
+
 - c:\myWorkEnvironemnt\MyEaScripts\
 
 Remark:
@@ -31,6 +36,7 @@ You have to restart after a change of the Environment Variable value the involve
 - EA
 
 ## Procedure
+
 
 1. Install VS 2017
 2. Clone 'EnterpriseArchitect_ScriptDotNet'
@@ -44,10 +50,7 @@ You have to restart after a change of the Environment Variable value the involve
 8. Open EA model ScriptDotNet.eap
 9. Select a Package, Specialize, Scripts, TraversePackage
 
-### Update References
-
-
-#### Project ScriptCSharp
+### Project ScriptCSharp
 
 1. Project ScriptCSharp
 2. References, Add References
@@ -63,7 +66,7 @@ You have to restart after a change of the Environment Variable value the involve
 ![Add References](images/InstallationReferences.png)
 ![Reference property](images/InstallationProperty.png)
 
-#### Project ScriptCSharpLinq
+### Project ScriptCSharpLinq
 
 All of project ScriptCSharp and:
 

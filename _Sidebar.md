@@ -2,5 +2,6 @@
   * [Adapt EA VB Script](AdaptEaVbScript)
   * [Features](Features) 
   * [Installation](Installation)
+  * [Java](Java)
   * [Parts](Parts) 
   * [Tutorial](Tutorial)

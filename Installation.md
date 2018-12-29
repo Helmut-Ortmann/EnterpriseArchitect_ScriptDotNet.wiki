@@ -108,7 +108,16 @@ In the EA Script-Groups you create VB Scripts which later appear in Context Menu
 ![Script Group Project Search](images/ScriptGroupProjectSearch.png)
 ![Script Group Model Search](images/ScriptGroupModelSearch.png)
 
-### What helps me?
+## Import/Export EA Scripts
+
+- Configure
+  - Transfer
+    - Export Referenced Data
+    - Import Referenced Data  
+
+![Export Referenced Data](images/ExportReferencedData.png)
+
+## What helps me?
 
 - Restart EA, VisualStduio, .., because changes to Environment Variable takes effect after stert of the *.exe,..
 - [Where](https://stackoverflow.com/questions/304319/is-there-an-equivalent-of-which-on-the-windows-command-line) javac.exe from the comant line

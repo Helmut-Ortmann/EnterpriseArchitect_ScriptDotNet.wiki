@@ -58,6 +58,15 @@ In the EA Script-Groups you create VB Scripts which later appear in Context Menu
 ![Script Group Project Search](images/ScriptGroupProjectSearch.png)
 ![Script Group Model Search](images/ScriptGroupModelSearch.png)
 
+## Import/Export EA Scripts
+
+- Configure
+  - Transfer
+    - Export Referenced Data
+    - Import Referenced Data  
+
+![Export Referenced Data](images/ExportReferencedData.png)
+
 ## Glossary
 
 - VS Visual Studio 2017

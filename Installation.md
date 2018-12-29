@@ -9,7 +9,6 @@ Here you find information to setup and use C# (ScriptCSharp, ScriptCSharpAdvance
 
 For [Java](Java) folow the instructions in [Java](Java).
 
-
 ## Deployment
 
 ### Scripts Folder
@@ -107,7 +106,7 @@ In the EA Script-Groups you create VB Scripts which later appear in Context Menu
 
 ![Script Group and Browser Context](images/ScriptGroupContextMenu.png)
 ![Script Group Project Search](images/ScriptGroupProjectSearch.png)
-![Script Group Model Search](ScriptGroupModelSearch.png)
+![Script Group Model Search](images/ScriptGroupModelSearch.png)
 
 ### What helps me?
 

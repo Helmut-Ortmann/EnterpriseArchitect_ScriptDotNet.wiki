@@ -56,7 +56,7 @@ In the EA Script-Groups you create VB Scripts which later appear in Context Menu
 
 ![Script Group and Browser Context](images/ScriptGroupContextMenu.png)
 ![Script Group Project Search](images/ScriptGroupProjectSearch.png)
-![Script Group Model Search](ScriptGroupModelSearch.png)
+![Script Group Model Search](images/ScriptGroupModelSearch.png)
 
 ## Glossary
 

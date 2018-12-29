@@ -4,9 +4,9 @@
   - .NET like C#, F#, VB, C++
   - [Java](Java)
 
-for your EA Scripting and Querying
+for your EA Scripting and Querying.
 
-Implement your EA Scripts in .NET or Java and make only the glue-code to EA in JScript, VB Script or JavaScript. The minimal EA glue-code is responsible for EA integration and passing the parameters to your target environment (.NET or Jave)
+Implement your EA Scripts in .NET or Java and make only the glue-code to EA in JScript, VB Script or JavaScript. The minimal EA glue-code is responsible for EA integration and passing the parameters to your target environment (.NET or Jave).
 
 You use your IDE with your Debugger.
 

@@ -69,7 +69,7 @@ You have to restart after a change of the Environment Variable value the involve
 
 All of project ScriptCSharp and:
 
-- References, Add References, Browse, 
+- References, Add References, Browse,..
   - ScriptCSharpLinq\Library\hoLinqToSql.dll
 - Nuget packages
   - linq2db (2.6.1)
@@ -77,7 +77,7 @@ All of project ScriptCSharp and:
 
 ### Post-build event
 
-The Post-build event copies the \bin\release\ to your Script 
+The Post-build event copies the \bin\release\ to your Script
 
 ![Post-build event](images/InstallationPostBuildEvent.png)
 
@@ -117,7 +117,7 @@ In the EA Script-Groups you create VB Scripts which later appear in Context Menu
 
 ![Export Referenced Data](images/ExportReferencedData.png)
 
-## What helps me?
+## What helps me
 
 - Restart EA, VisualStduio, .., because changes to Environment Variable takes effect after stert of the *.exe,..
 - [Where](https://stackoverflow.com/questions/304319/is-there-an-equivalent-of-which-on-the-windows-command-line) javac.exe from the comant line

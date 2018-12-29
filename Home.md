@@ -21,10 +21,18 @@ The additional effort: Three lines or so glue-code to connect to the C# Console 
 
 ## Principle
 
+One line of code and your are in your Java, C#, VB, F#, C++ environment!
+
 EA:  
 
 ```vbScript
-result = RunCommand(myScript.exe, "DoTask1", guid, "") ' vb script glue-code
+' Run the C# Console Programm,
+result = RunCommand(myScript.exe, "DoTask1", guid, "", "") ' C# vb script glue-code
+```
+
+```vbScript
+' Run the Java Class, let Java do everything
+result = RunCommandJava("%EA_SCRIPT_HOME%", "SparxSystems.RepositoryInterface", " ", " "," ", " ") ' Java vb script glue-code
 ```
 
 .NET:
@@ -42,6 +50,9 @@ switch (command) {  // Decide what to do
 ```
 
 [Java](Java):
+```vbScript
+// Insert your code snippet to handle the job at hand
+```
 
 ## EA glue-code
 

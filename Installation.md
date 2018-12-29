@@ -1,13 +1,14 @@
 # Installation
 
-## Installation
-
-Here you find information to setup and use ScriptCSharp in an Visual Studio environment with your EA model. Other IDEs are working similare.
+Here you find information to setup and use C# (ScriptCSharp, ScriptCSharpAdvanced) in an Visual Studio environment with your EA model. Other IDEs are working similare.
 
 - Setup Visual 2017
 - Setup EA
 - Environment Variables
   - EA_SCRIPT_HOME Folder with all the C# *.dll, *.exe
+
+For [Java](Java) folow the instructions in [Java](Java).
+
 
 ## Deployment
 
@@ -36,7 +37,6 @@ You have to restart after a change of the Environment Variable value the involve
 - EA
 
 ## Procedure
-
 
 1. Install VS 2017
 2. Clone 'EnterpriseArchitect_ScriptDotNet'
@@ -93,6 +93,27 @@ Adapt & run:
 
 ![Run Script TraversePackage from Browser](images/TutorialTraversePackage.png)
 
+## EA Script-Types
+
+In the EA Script-Groups you create VB Scripts which later appear in Context Menues.
+
+| Group       | Description                                                  | ContextMenu of                    |
+| ---         | ---                                                          | -----                             |
+| Browser     | Works from Browser                                           | Browser                           |
+| Diagram     | Works from Diagram                                           | Diagram                           |
+| ModelSearch | Result row in Search Window                                  | Selected rows in Search Window    |
+| ModelSearch | Result row in Search Window                                  | no                                |
+| Search      | Should be a Search, entry 'Script' in Category Search Window | no                                |
+
+![Script Group and Browser Context](images/ScriptGroupContextMenu.png)
+![Script Group Project Search](images/ScriptGroupProjectSearch.png)
+![Script Group Model Search](ScriptGroupModelSearch.png)
+
+### What helps me?
+
+- Restart EA, VisualStduio, .., because changes to Environment Variable takes effect after stert of the *.exe,..
+- [Where](https://stackoverflow.com/questions/304319/is-there-an-equivalent-of-which-on-the-windows-command-line) javac.exe from the comant line
+
 ## Glossary
 
 - VS Visual Studio 2017
@@ -100,3 +121,7 @@ Adapt & run:
 ## References
 
 - [EA Script Group Properties](https://sparxsystems.com/enterprise_architect_user_guide/14.0/automation/scripts_tab.html)
+- [SPARX Community: Hybrid Scripting with C# for VB Script](http://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script)
+- [SPARX Webinar Hybrid Scripting](http://www.sparxsystems.com/resources/webinar/release/ea13/videos/hybrid-scripting.html)
+- [SPARX Tutorial Hybrid Scripting](http://www.sparxsystems.com/resources/user-guides/automation/hybrid-scripting.pdf)
+- [Where is the exe?](https://stackoverflow.com/questions/304319/is-there-an-equivalent-of-which-on-the-windows-command-line)

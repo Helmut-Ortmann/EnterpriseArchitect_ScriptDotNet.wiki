@@ -40,7 +40,7 @@ You can [debug](#debug-session) your code with VS / your IDE. You have to:
 
 - Ensure Project Debug Properties:
   - Start external program
-    - C:\Program Files (x86)\Sparx Systems\EA\EA.exe 
+    - C:\Program Files (x86)\Sparx Systems\EA\EA.exe
 - Environment Variable 'EA_SCRIPT_HOME' set to the debug\bin folder
   - SETX EA_SCRIPT_HOME c:\MyVsSolutionPath\ScriptCSharp\bin\Debug\
   - Adapt and run ScriptCSharp\Scripts\SetEnvDebug.bat
@@ -104,3 +104,8 @@ This description uses the delivered ScriptDotNet.eap Repository.
 ## References
 
 - [EA Script Group Properties](https://sparxsystems.com/enterprise_architect_user_guide/14.0/automation/scripts_tab.html)
+- [EA Community](https://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script), Use C#, VB, F#, Java for your VB Scripting
+- [SPARX Webinar Hybrid Scripting](http://www.sparxsystems.com/resources/webinar/release/ea13/videos/hybrid-scripting.html)
+- [SPARX Tutorial Hybrid Scripting](http://www.sparxsystems.com/resources/user-guides/automation/hybrid-scripting.pdf)
+- [Where is the exe?](https://stackoverflow.com/questions/304319/is-there-an-equivalent-of-which-on-the-windows-command-line)
+- [Why LINQ beats SQL](https://www.linqpad.net/WhyLINQBeatsSQL.aspx)

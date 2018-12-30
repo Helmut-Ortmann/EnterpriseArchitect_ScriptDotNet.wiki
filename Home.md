@@ -79,6 +79,7 @@ runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", "", ""
 1. [Installation C#](Installation)
 2. [Tutorial C#](Tutorial)
 3. [Java](Java)
+4. Use it for other languages, VB, F#, C++, or?
 
 ## Participate & influence
 

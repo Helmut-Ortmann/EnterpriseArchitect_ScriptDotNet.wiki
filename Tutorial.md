@@ -16,7 +16,7 @@ See [Installation](Installation)
 
 - Unzip EaScripts.zip to your Script folder (eg. c:\productive\MyEaScriptFolder\)
 - Set User Environment Variable
-  - EA_SCRIPT_HOME=c:\productive\MyEaScriptFolder\
+  - EA_SCRIPT_HOME=c:\\&lt;myProductive>\\&lt;MyEaScriptFolder>\
 - Start EA Repository: ScriptDotNet.eap
 - [Launch Script](#Launch)  
 

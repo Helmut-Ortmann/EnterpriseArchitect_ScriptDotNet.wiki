@@ -18,7 +18,7 @@ Implement your EA Scripts in .NET or [Java](Java) and make only the glue-code to
 
 ## Principle
 
-One line of code and your are in your Java, C#, VB, F#, C++ environment!
+One line of code and you are in your Java, C#, VB, F#, C++ environment!
 
 **EA:**  
 

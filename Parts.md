@@ -11,7 +11,7 @@ ScriptDotNet ships with the following parts:
 
 ### ScriptCSharp
 
-C# project to show how to implement scripting with C#.
+C# [project](../tree/master/ScriptCSharpLinq) to show how to implement scripting with C#.
 
 - Console Application, ScriptCSharp.exe
 - [Helper Scripts](#Scripts) (Install, Test, Set environemnt Variable)

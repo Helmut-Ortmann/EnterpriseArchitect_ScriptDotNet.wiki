@@ -41,7 +41,7 @@ For [Java](Java) follow the instructions in [Java](Java).
 
 ### References Project ScriptCSharpLinq
 
-All of [Project ScriptCSharpLinq](../tree/master/ScriptCSharp) and:
+All of [Project ScriptCSharpLinq](../tree/master/ScriptCSharpLinq) and:
 
 - References, Add References, Browse,..
   - ScriptCSharpLinq\Library\hoLinqToSql.dll

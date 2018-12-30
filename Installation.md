@@ -1,6 +1,6 @@
 # Installation
 
-Here you find information to setup and use C# (Project: [ScriptCSharp](../tree/master/ScriptCSharp), [ScriptCSharpAdvanced](../tree/master/ScriptCSharpAdvanced)) in an Visual Studio environment with your EA model. Other IDEs or languages are working similare.
+Here you find information to setup and use C# (Project: [ScriptCSharp](../tree/master/ScriptCSharp), [ScriptCSharpLinq](../tree/master/ScriptCSharpLinq)) in an Visual Studio environment with your EA model. Other IDEs or languages are working similare.
 
 - Setup Visual 2017
 - Setup EA or use the delivered EA model

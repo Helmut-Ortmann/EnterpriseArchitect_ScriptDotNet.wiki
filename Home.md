@@ -50,14 +50,14 @@ switch (command) {  // Decide what to do
 
 ```vbScript
 public void PrintPackage( org.sparx.Package pkg)
-	{
-		Trace( pkg.GetName());
-		Collection<org.sparx.Package> packages = pkg.GetPackages();
-		for(short i = 0; i < packages.GetCount(); i++)
-		{
-			PrintPackage(packages.GetAt(i));
-		}
-	}
+    {
+        Trace( pkg.GetName());
+        Collection<org.sparx.Package> packages = pkg.GetPackages();
+        for(short i = 0; i < packages.GetCount(); i++)
+        {
+            PrintPackage(packages.GetAt(i));
+        }
+    }
 ```
 
 ## EA glue-code

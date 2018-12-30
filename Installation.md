@@ -9,8 +9,6 @@ Here you find information to setup and use C# (Project: [ScriptCSharp](../tree/m
 
 For [Java](Java) follow the instructions in [Java](Java).
 
-
-
 ## Procedure
 
 1. Install VS 2017

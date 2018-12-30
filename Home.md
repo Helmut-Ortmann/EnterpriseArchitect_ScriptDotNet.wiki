@@ -20,7 +20,7 @@ Implement your EA Scripts in .NET or [Java](Java) and make only the glue-code to
 
 One line of code and you are in your Java, C#, VB, F#, C++ environment!
 
-**EA:**  
+**EA:**  See [ScriptCSharp.cs](../blob/master/ScriptCSharp/CSharp/ScriptCSharp.cs)
 
 ```vbScript
 ' Run the C#, VB, F#, C++ Console Programm,

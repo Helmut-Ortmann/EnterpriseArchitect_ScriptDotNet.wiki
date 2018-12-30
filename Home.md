@@ -20,7 +20,7 @@ Implement your EA Scripts in .NET or [Java](Java) and make only the glue-code to
 
 One line of code and you are in your Java, C#, VB, F#, C++ environment!
 
-**EA:**  See [ScriptCSharp.cs](../blob/master/ScriptCSharp/CSharp/ScriptCSharp.cs)
+**EA:**  VB Script glue-code
 
 ```vbScript
 ' Run the C#, VB, F#, C++ Console Programm,
@@ -32,7 +32,7 @@ result = RunCommand(myScript.exe, "DoTask1", guid, "", "") ' C# vb script glue-c
 result = RunCommandJava("%EA_SCRIPT_HOME%", "SparxSystems.RepositoryInterface", " ", " "," ", " ") ' Java vb script glue-code
 ```
 
-**.NET:**
+**.NET:** See [ScriptCSharp.cs](../blob/master/ScriptCSharp/CSharp/ScriptCSharp.cs)
 
 ```C#
 switch (command) {  // Decide what to do

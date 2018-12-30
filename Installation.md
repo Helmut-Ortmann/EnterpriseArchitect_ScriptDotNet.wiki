@@ -13,7 +13,7 @@ For [Java](Java) follow the instructions in [Java](Java).
 
 1. Install VS 2017
 2. Clone 'EnterpriseArchitect_ScriptDotNet'
-3. [Update References](#update-references)
+3. [Update References](#References-Project-ScriptCSharp)
 4. Create your Script Library (e.g. c:\temp\EaScripts\)
 5. [Update Post-build event](#post-build-event), release for Script installation in productive environment
    - Project Properties, Build Events, Edit Pre-build...
@@ -23,7 +23,7 @@ For [Java](Java) follow the instructions in [Java](Java).
 8. Open EA model ScriptDotNet.eap
 9. Select a Package, Specialize, Scripts, TraversePackage
 
-### Project ScriptCSharp
+### References Project ScriptCSharp
 
 1. Project ScriptCSharp
 2. References, Add References
@@ -39,7 +39,7 @@ For [Java](Java) follow the instructions in [Java](Java).
 ![Add References](images/InstallationReferences.png)
 ![Reference property](images/InstallationProperty.png)
 
-### Project ScriptCSharpLinq
+### References Project ScriptCSharpLinq
 
 All of project ScriptCSharp and:
 

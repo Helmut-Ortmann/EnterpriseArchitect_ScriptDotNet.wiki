@@ -3,5 +3,6 @@
   * [Features](Features) 
   * [Installation](Installation)
   * [Java](Java)
+  * [Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
   * [Parts](Parts) 
   * [Tutorial](Tutorial)

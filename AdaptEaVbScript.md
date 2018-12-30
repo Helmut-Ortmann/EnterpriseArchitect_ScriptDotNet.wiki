@@ -2,8 +2,8 @@
 
 Create an EA Vb Script to adapt it with a little glue-code:
 
-* Include: !INC ScriptDotNet.RunCommandVb
-* Glue to your code: runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage",guid, ""
+- Include: !INC ScriptDotNet.RunCommandVb
+- Glue to your code: runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage",guid, ""
 
 The beauty is that EA uses templates and you have to fill in three lines or so.
 
@@ -27,7 +27,7 @@ runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", thePackage.Pac
 
 ## Glossary
 
-* VS Visual Studio 2017
+- VS Visual Studio 2017
 
 ## References
 
@@ -38,4 +38,3 @@ runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", thePackage.Pac
 - [Where is the exe?](https://stackoverflow.com/questions/304319/is-there-an-equivalent-of-which-on-the-windows-command-line)
 - [Why LINQ beats SQL](https://www.linqpad.net/WhyLINQBeatsSQL.aspx)
 - [WiKi](../../wiki)
-

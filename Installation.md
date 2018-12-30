@@ -49,20 +49,20 @@ All of [Project ScriptCSharpLinq](../tree/master/ScriptCSharpLinq) and:
   - linq2db (2.6.1)
   - MoreLinq (useful extensions LINQ)
 
-### Post-build event
+## Post-build event
 
 The Post-build event copies the \bin\release\ to your Script
 
 ![Post-build event](images/InstallationPostBuildEvent.png)
 
-### Adapt & Run SetEnvProductive.bat
+## Adapt & Run SetEnvProductive.bat
 
 Adapt & run:
 
 - SetEnvDebug.bat  (path: bin\debug of your environment)  
 - SetEnvProductive.bat (path: bin\release of your environment)
 
-### First try
+## First try
 
 ![Run Script TraversePackage from Browser](images/TutorialTraversePackage.png)
 
@@ -106,7 +106,7 @@ The *.exe to call from VB Script is then:
 The User Environment Variable **'EA_SCRIPT_HOME'** points to the Scripts Folder.
 
 The script 'SetEnvProductive.bat' sets it to your productive environment.
-The script 'SetEnvDebug.bat' sety it to your debug environment
+The script 'SetEnvDebug.bat' sets it to your debug environment
 
 Example:
 

@@ -1,20 +1,17 @@
 # EnterpriseArchitect_ScriptDotNet
 
-- Use the power of
-  - .NET like C#, F#, VB, C++
-  - [Java](Java)
+Use the power of
+
+- .NET like C#, F#, VB, C++
+- [Java](Java)
 
 for your EA Scripting and Querying.
 
-Implement your EA Scripts in .NET or Java and make only the glue-code to EA in JScript, VB Script or JavaScript. The minimal EA glue-code is responsible for EA integration and passing the parameters to your target environment (.NET or Jave).
-
-You use your IDE with your Debugger.
-
-The additional effort: Three lines or so glue-code to connect to the C# Console Application which does the heavy work.
+Implement your EA Scripts in .NET or [Java](Java) and make only the glue-code to EA in JScript, VB Script or JavaScript. The minimal EA glue-code is responsible for EA integration and passing the parameters to your target environment (.NET or [Java](Java)).
 
 ## Benefits
 
-- Find your typos at compile time
+- Let the compiler work for you
 - A vast amount of libraries, examples and tutorials
 - Easy testing and debugging
 - [LINQ for SQL](https://www.linqpad.net/WhyLINQBeatsSQL.aspx), the powerful way of SQL
@@ -23,10 +20,10 @@ The additional effort: Three lines or so glue-code to connect to the C# Console 
 
 One line of code and your are in your Java, C#, VB, F#, C++ environment!
 
-EA:  
+**EA:**  
 
 ```vbScript
-' Run the C# Console Programm,
+' Run the C#, VB, F#, C++ Console Programm,
 result = RunCommand(myScript.exe, "DoTask1", guid, "", "") ' C# vb script glue-code
 ```
 
@@ -35,7 +32,7 @@ result = RunCommand(myScript.exe, "DoTask1", guid, "", "") ' C# vb script glue-c
 result = RunCommandJava("%EA_SCRIPT_HOME%", "SparxSystems.RepositoryInterface", " ", " "," ", " ") ' Java vb script glue-code
 ```
 
-.NET:
+**.NET:**
 
 ```C#
 switch (command) {  // Decide what to do
@@ -49,7 +46,8 @@ switch (command) {  // Decide what to do
 }
 ```
 
-[Java](Java):
+**[Java](Java)**:
+
 ```vbScript
 // Insert your code snippet to handle the job at hand
 ```

@@ -25,7 +25,7 @@ For [Java](Java) follow the instructions in [Java](Java).
 
 ### References Project ScriptCSharp
 
-1. Project ScriptCSharp
+1. [Project ScriptCSharp](../tree/master/ScriptCSharp)
 2. References, Add References
 3. Select, Edit
    - Interop.EA
@@ -41,7 +41,7 @@ For [Java](Java) follow the instructions in [Java](Java).
 
 ### References Project ScriptCSharpLinq
 
-All of project ScriptCSharp and:
+All of [Project ScriptCSharpLinq](../tree/master/ScriptCSharp) and:
 
 - References, Add References, Browse,..
   - ScriptCSharpLinq\Library\hoLinqToSql.dll

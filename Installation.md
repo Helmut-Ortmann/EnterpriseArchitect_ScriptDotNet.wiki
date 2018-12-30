@@ -1,39 +1,15 @@
 # Installation
 
-Here you find information to setup and use C# (Project: [ScriptCSharp](../tree/master/ScriptCSharp), ScriptCSharpAdvanced) in an Visual Studio environment with your EA model. Other IDEs are working similare.
+Here you find information to setup and use C# (Project: [ScriptCSharp](../tree/master/ScriptCSharp), [ScriptCSharpAdvanced](../tree/master/ScriptCSharpAdvanced)) in an Visual Studio environment with your EA model. Other IDEs or languages are working similare.
 
 - Setup Visual 2017
-- Setup EA
+- Setup EA or use the delivered EA model
 - Environment Variables
-  - EA_SCRIPT_HOME Folder with all the C# *.dll, *.exe
+  - **EA_SCRIPT_HOME** Folder with all the C# *.dll, *.exe
 
-For [Java](Java) folow the instructions in [Java](Java).
+For [Java](Java) follow the instructions in [Java](Java).
 
-## Deployment
 
-### Scripts Folder
-
-The place where the [Post-build](#post-build-event) event copies the *.exe and *.dll files and EA calls the C# Console Applications.
-
-The *.exe to call from VB Script is then:
-
-- %EA_SCRIPT_HOME%ScriptCSharp.exe or whatever the name is
-
-### Environment Variable
-
-The User Environment Variable **'EA_SCRIPT_HOME'** points to the Scripts Folder.
-
-The script 'SetEnvProductive.bat' sets it to your productive environment.
-The script 'SetEnvDebug.bat' sety it to your debug environment
-
-Example:
-
-- c:\myWorkEnvironemnt\MyEaScripts\
-
-Remark:
-You have to restart after a change of the Environment Variable value the involved Windows processes:
-
-- EA
 
 ## Procedure
 
@@ -116,6 +92,32 @@ In the EA Script-Groups you create VB Scripts which later appear in Context Menu
     - Import Referenced Data  
 
 ![Export Referenced Data](images/ExportReferencedData.png)
+
+## Deployment
+
+### Scripts Folder
+
+The place where the [Post-build](#post-build-event) event copies the *.exe and *.dll files and EA calls the C# Console Applications.
+
+The *.exe to call from VB Script is then:
+
+- **%EA_SCRIPT_HOME%ScriptCSharp.exe** or whatever the name is
+
+### Environment Variable
+
+The User Environment Variable **'EA_SCRIPT_HOME'** points to the Scripts Folder.
+
+The script 'SetEnvProductive.bat' sets it to your productive environment.
+The script 'SetEnvDebug.bat' sety it to your debug environment
+
+Example:
+
+- c:\myWorkEnvironemnt\MyEaScripts\
+
+Remark:
+You have to restart after a change of the Environment Variable value the involved Windows processes:
+
+- EA
 
 ## What helps me
 

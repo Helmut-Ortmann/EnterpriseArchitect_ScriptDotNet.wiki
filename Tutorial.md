@@ -4,9 +4,9 @@ This tutorial shows you:
 
 - How C# Scripts called from EA VB Scripts are working
 - How to develop your own C# scripts
-- The knowledge to use other languages like Java
+- The knowledge to use other languages like Java, VB, F#, C++
 
- This tutorial assumes you are using Visual Studio 2017. You may use other IDEs.
+ This tutorial assumes you are using Visual Studio 2017. You may use other IDEs. For Java see [Java](Java).
 
 ## Installation
 

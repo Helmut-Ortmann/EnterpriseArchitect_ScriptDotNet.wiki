@@ -59,24 +59,15 @@ To give you a start:
 
 ##### RunCommandVb.vbs
 
-###### Parameter
+Calls the Scripting in your language according to the technology used
 
-Typically the function to call in C#/Java has the following parameter:
-
-- TheScript
-  - C# ConsoleAplication.exe
-  - Java Folder with the Classes, here called baseFolder
-- eaClass Only Java, typically 'SparxSystems.RepositoryInterface'
-- Command (e.g. "Print", "Search",..)
-- guid    (the guid of an object to do something with)
-- par3    (free))
-
-###### Signature
-
-- C#
+- .NET: C#, VB, F#, C++
   - Function RunCommand(CommandExe, param1, param2, param3)
+  - CommandExe: The Console Application (*.exe) to call).
 - Java
   - Function RunCommandJava(baseFolder, eaClass, param1, param2, param3)
+  - baseFolder: The folder with *.jar, *.dll,*.class,*,
+  - eaClass: The Class where the functionality is implemented
 
 ### ScriptCSharpLinq
 

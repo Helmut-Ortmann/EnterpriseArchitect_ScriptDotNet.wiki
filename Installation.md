@@ -1,6 +1,6 @@
 # Installation
 
-Here you find information to setup and use C# (Project: [ScriptCSharp](../tree/master/ScriptCSharp), [ScriptCSharpLinq](../tree/master/ScriptCSharpLinq)) in an Visual Studio environment with your EA model. Other IDEs or languages are working similare.
+Here you find information to setup and use C# (Projects: [ScriptCSharp](../tree/master/ScriptCSharp), [ScriptCSharpLinq](../tree/master/ScriptCSharpLinq)) in an Visual Studio environment with your EA model. Other IDEs or languages are working similare.
 
 - Setup Visual 2017
 - Setup EA or use the delivered EA model
@@ -27,16 +27,25 @@ For [Java](Java) follow the instructions in [Java](Java).
 
 1. [Project ScriptCSharp](../tree/master/ScriptCSharp)
 2. References, Add References
-3. Select, Edit
-   - Interop.EA
-   - SparxSystems.Repository
-   - Path: your EA Installation
-   - Properties:
-     - Copy Local: true
-     - Embed Interop Types: false
-4. References, Add References, Assemblies, System.Windows.Forms
+3. Select/Browse
+   - Browse
+     - Interop.EA
+     - SparxSystems.Repository
+     - Path: your EA Installation
+     - Properties:
+       - Copy Local: true
+       - Embed Interop Types: false
+   - Assemblies: 
+4. References, Add References, Assemblies,
+   - System.Windows.Forms
+   - System.Speech
+
+#### Browse References
 
 ![Add References](images/InstallationReferences.png)
+
+#### Reference properties
+
 ![Reference property](images/InstallationProperty.png)
 
 ### References Project ScriptCSharpLinq
@@ -70,7 +79,7 @@ Adapt & run:
 
 In the EA Script-Groups you create VB Scripts which later appear in Context Menues.
 
-| Group           | Description                                                  | ContextMenu of                    |
+| Group           | Description                                                  | Context Menu of                    |
 | ---             | ---                                                          | -----                             |
 | Browser         | Works from Browser                                           | Browser                           |
 | Diagram         | Works from Diagram                                           | Diagram                           |

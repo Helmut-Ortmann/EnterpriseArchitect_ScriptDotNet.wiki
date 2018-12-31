@@ -70,13 +70,13 @@ Adapt & run:
 
 In the EA Script-Groups you create VB Scripts which later appear in Context Menues.
 
-| Group       | Description                                                  | ContextMenu of                    |
-| ---         | ---                                                          | -----                             |
-| Browser     | Works from Browser                                           | Browser                           |
-| Diagram     | Works from Diagram                                           | Diagram                           |
-| ModelSearch | Result row in Search Window                                  | Selected rows in Search Window    |
-| ModelSearch | Result row in Search Window                                  | no                                |
-| Search      | Should be a Search, entry 'Script' in Category Search Window | no                                |
+| Group           | Description                                                  | ContextMenu of                    |
+| ---             | ---                                                          | -----                             |
+| Browser         | Works from Browser                                           | Browser                           |
+| Diagram         | Works from Diagram                                           | Diagram                           |
+| ModelSearch     | Result row in Search Window                                  | Selected rows in Search Window    |
+| Normal          | Runs the Script, no context                                  | no                                |
+| Project Search  | Should be a Search, entry 'Script' in Category Search Window | no                                |
 
 ![Script Group and Browser Context](images/ScriptGroupContextMenu.png)
 ![Script Group Project Search](images/ScriptGroupProjectSearch.png)

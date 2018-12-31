@@ -16,6 +16,8 @@ Implement your EA Scripts in .NET or [Java](Java) and make only the glue-code to
 - Easy testing and debugging
 - [LINQ for SQL](https://www.linqpad.net/WhyLINQBeatsSQL.aspx), the powerful way of SQL
 
+![Example Text to Speech](images/TextToSpeech.png)
+
 ## Principle
 
 One line of code and you are in your Java, C#, VB, F#, C++ environment!
@@ -73,6 +75,10 @@ You may condense this code section to (one line of EA VB Script code):
 ' Call C# "TraversePackage" and make everything there
 runCommand "%EA_SCRIPT_HOME%ScriptCSharp.exe", "TraversePackage", "", ""
 ```
+
+## Examples
+
+See [Parts, EA VB Scripts](Parts#EA-VB-Scripts)
 
 ## Try it
 

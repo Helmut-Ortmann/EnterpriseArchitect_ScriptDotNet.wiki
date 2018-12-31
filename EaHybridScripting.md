@@ -1,13 +1,11 @@
 # EA  Hybrid Scripting
 
-The delivered EA Repository 'ScriptDotNet.eap' contains the EA standard solutions for running Scripts in 
+The delivered EA Repository 'ScriptDotNet.eap' contains the EA standard solutions for running Scripts in
 
 - Java
 - C#
 
 ## My Environment
-
-
 
 ## Glossary
 

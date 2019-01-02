@@ -52,10 +52,9 @@ In the EA Script-Groups you create VB Scripts which later appear in Context Menu
 | ---                               | ---                                                                              | -----                                         |
 | Browser                           | Works from Browser Context                                                       | Browser                                       |
 | Diagram                           | Works from Diagram Context                                                       | Diagram                                       |
-| ModelSearch                       | Result row in Search Window, context of Project Search results                   | Selected rows in Search Window                |
+| [ModelSearch](#Model-Search)      | Result row in Search Window, context of Project Search results                   | Selected rows in Search Window                |
 | [ProjectSearch](#Project-Search)  | Search in Project, shows up in Category of EA Project Search Window (CTRL+F)     | Category in EA Project Search Window (CTRL+F) |
 | Normal                            | A piece of code you can start                                                    | no                                            |
-
 
 ![Script Group and Browser Context](images/ScriptGroupContextMenu.png)
 ![ListDiagramElements](images/TutorialListDiagramElements.png)

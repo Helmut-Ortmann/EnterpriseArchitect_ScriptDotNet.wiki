@@ -47,17 +47,17 @@ Remember: Take the EA-Template and add three or so lines of code and you have do
 
 To give you a start:
 
-| Name                 | Group   | Function                                           |
-|---                   |---      |---                                                 |
-| AutomationScripts.xml|         | xml file to import the Scripts into EA             |
-| ListDiagramElements  | Diagram | Example to run a Script from the Diagram Context   |
-| ModelSearch          | ModelSearch | Output selected item in "Find in project"      |
-| ProjectSearchLinq    | ProjectSearch | Search implemented with LINQ to SQL          |
-| ProjectSearchScript    | ProjectSearch | Search implemented with SQL                |
-| RunCommandVb         | Normal  | Calls ScriptCSharp.exe for C#/Java                 |
-| RunCommandVbTest     | Normal  | Test RunCommandVb and the call of ScriptCSharp.exe |
-| TextToSpeech         | Diagram, Browser, ModelSearch  | Read context item out aloud |
-| TraversePackage      | Browser | Example to run a Script from the Browser Context   |
+| Name                 | Group                          | Function                                            |
+|---                   |---                             |---                                                  |
+| AutomationScripts.xml|                                | xml file to import the Scripts into EA              |
+| ListDiagramElements  | Diagram                        | Example to run a Script from the Diagram Context    |
+| ModelSearch          | ModelSearch                    | Output selected item in "Find in project"           |
+| ProjectSearchLinq    | ProjectSearch                  | Search implemented with LINQ to SQL                 |
+| ProjectSearchScript  | ProjectSearch                  | Search implemented with SQL                         |
+| RunCommandVb         | Normal                         | Calls ScriptCSharp.exe for C#/Java                  |
+| RunCommandVbTest     | Normal                         | Test RunCommandVb and the call of ScriptCSharp.exe  |
+| TextToSpeech         | Diagram, Browser, ModelSearch  | Read context item out aloud                         |
+| TraversePackage      | Browser                        | Example to run a Script from the Browser Context    |
 
 ![EA VB Scripts](images/VbScriptsOverview.png)
 

@@ -36,7 +36,11 @@ Run a Script on a selected row of Search Results.
 
 ### Project Search
 
-Add a new Search to your EA Search Window (Category "Scripts").
+Adds a new Search to your EA project Search Window, Category "Scripts". The beauty is that you can implement Project Searches which aren't possible with SQL.
+
+You can, e.g. use such Project Search Scripts in:
+
+- Matrix to collect source and target items to visualise.
 
 ![Script Group Project Search](images/ScriptGroupProjectSearch.png)
 
@@ -44,13 +48,14 @@ Add a new Search to your EA Search Window (Category "Scripts").
 
 In the EA Script-Groups you create VB Scripts which later appear in Context Menues.
 
-| Group       | Description                                                  | ContextMenu of                    |
-| ---         | ---                                                          | -----                             |
-| Browser     | Works from Browser                                           | Browser                           |
-| Diagram     | Works from Diagram                                           | Diagram                           |
-| ModelSearch | Result row in Search Window                                  | Selected rows in Search Window    |
-| ModelSearch | Result row in Search Window                                  | no                                |
-| Search      | Should be a Search, entry 'Script' in Category Search Window | no                                |
+| Group                             | Description                                                                      | ContextMenu of                                |
+| ---                               | ---                                                                              | -----                                         |
+| Browser                           | Works from Browser Context                                                       | Browser                                       |
+| Diagram                           | Works from Diagram Context                                                       | Diagram                                       |
+| ModelSearch                       | Result row in Search Window, context of Project Search results                   | Selected rows in Search Window                |
+| [ProjectSearch](#Project Search)  | Search in Project, shows up in Category of EA Project Search Window (CTRL+F)     | Category in EA Project Search Window (CTRL+F) |
+| Normal                            | A piece of code you can start                                                    | no                                            |
+
 
 ![Script Group and Browser Context](images/ScriptGroupContextMenu.png)
 ![ListDiagramElements](images/TutorialListDiagramElements.png)

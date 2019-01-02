@@ -15,7 +15,7 @@ Implement your EA Scripts in .NET or [Java](Java) and make only the glue-code to
 - Let IDE and compiler work for you
 - A vast amount of libraries, examples and tutorials
 - Easy testing and debugging
-- With [Project Search Scripts](Features#Project-Search) also non SQL solutions are possible (Matrix, Recursive)
+- With [Project Search Scripts](Features#Project-Search) also non-SQL solutions are possible (Matrix, Recursive)
 - [LINQ for SQL](https://www.linqpad.net/WhyLINQBeatsSQL.aspx), the powerful way of SQL
 
 ![Example Text to Speech](images/TextToSpeech.png)

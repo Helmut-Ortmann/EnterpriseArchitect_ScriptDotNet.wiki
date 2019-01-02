@@ -51,9 +51,9 @@ To give you a start:
 |---                   |---                             |---                                                  |
 | AutomationScripts.xml|                                | xml file to import the Scripts into EA              |
 | ListDiagramElements  | Diagram                        | Example to run a Script from the Diagram Context    |
-| ModelSearch          | ModelSearch                    | Output selected item in "Find in project"           |
-| ProjectSearchLinq    | ProjectSearch                  | Search implemented with LINQ to SQL                 |
-| ProjectSearchScript  | ProjectSearch                  | Search implemented with SQL                         |
+| ModelSearch          | [ModelSearch](Features#Model-Search)       | Output selected item in "Find in project"           |
+| ProjectSearchLinq    | [ProjectSearch](Features#Project-Search)   | Search implemented with LINQ to SQL                 |
+| ProjectSearchScript  | [ProjectSearch](Features#Project-Search)   | Search implemented with SQL                         |
 | RunCommandVb         | Normal                         | Calls ScriptCSharp.exe for C#/Java                  |
 | RunCommandVbTest     | Normal                         | Test RunCommandVb and the call of ScriptCSharp.exe  |
 | TextToSpeech         | Diagram, Browser, ModelSearch  | Read context item out aloud                         |

@@ -91,6 +91,12 @@ See [Parts, EA VB Scripts](Parts#EA-VB-Scripts)
 3. [Java](Java)
 4. Use it for other languages, VB, F#, C++, or?
 
+## Other languages
+
+SPARX delivers DLLs for seamless integration of the current model shown in Windows and the Scripts written in Java or .NET. You can use other languages like Python, but you lose the tight integration with the displayed model.
+
+For example, you cannot determine the context diagram in, e.g. Python or output search results from Python to your Windows Session. Things related to visualisation you have to do by the well known Script languages VB Script, JScript, JavaScript or Java and .NET languages.
+
 ## Participate & influence
 
 I appreciate your opinions and advice!

@@ -5,4 +5,5 @@
   * [Java](Java)
   * [Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
   * [Parts](Parts) 
+  * [Python](Python)
   * [Tutorial](Tutorial)

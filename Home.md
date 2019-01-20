@@ -93,9 +93,51 @@ See [Parts, EA VB Scripts](Parts#EA-VB-Scripts)
 
 ## Other languages
 
-SPARX delivers DLLs for seamless integration of the current model shown in Windows and the Scripts written in Java or .NET. You can use other languages like Python, but you lose the tight integration with the displayed model.
+You can use every language which allows communicating with [Windows COM](https://en.wikipedia.org/wiki/Component_Object_Model) like:
 
-For example, you cannot determine the context diagram in, e.g. Python or output search results from Python to your Windows Session. Things related to visualisation you have to do by the well known Script languages VB Script, JScript, JavaScript or Java and .NET languages.
+- Python
+- Perl
+
+### Pro
+
+- The language and infrastructure you are familiar with
+- Your established SW Life-Cycle
+
+### Cons
+
+- No context information for EA functions
+
+### Concept
+
+1. EA: Call Python
+2. Python:
+   - Connect to EA (first EA instance)
+   - Do your business
+     - You have access to the full EA API 
+
+### Example
+
+The example is written in Python. The principle is the same.
+
+```python
+# get the first running EA object
+eaApp = win32com.client.Dispatch("EA.App")
+# get the Repository object
+rep = eaApp.Repository
+
+# get context element and its type
+type = rep.GetContextItemType()
+obj = None
+# Check if type is plausible
+if (type > 0): 
+    obj = rep.GetContextObject()
+    name = obj.Name  
+
+```
+
+### Restrictions
+
+If you load in your code a Repository you'll loose the connection to the EA GUI. This means you can't get selected items or output something to the EA GUI.
 
 ## Participate & influence
 

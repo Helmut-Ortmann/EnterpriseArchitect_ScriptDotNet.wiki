@@ -78,18 +78,18 @@ public void PrintPackage( org.sparx.Package pkg)
 **[Python](Python)**
 
 ```python
-# get the first running EA object
-eaApp = win32com.client.Dispatch("EA.App")
-# get the Repository object
-rep = eaApp.Repository
+    # get the first running EA object
+    eaApp = win32com.client.Dispatch("EA.App")
+    # get the Repository object
+    rep = eaApp.Repository
 
-# get context element and its type
-type = rep.GetContextItemType()
-obj = None
-# Check if type is plausible
-if (type > 0): 
-    obj = rep.GetContextObject()
-    name = obj.Name  
+    # get context element and its type
+    type = rep.GetContextItemType()
+    obj = None
+    # Check if type is plausible
+    if (type > 0):
+        obj = rep.GetContextObject()
+        name = obj.Name  
 
 ```
 
@@ -140,7 +140,7 @@ You can use every language which allows communicating with [Windows COM](https:/
 2. Python:
    - Connect to EA (first EA instance)
    - Do your business
-     - You have access to the full EA API 
+     - You have access to the full EA API
 
 ### Example
 
@@ -156,7 +156,7 @@ rep = eaApp.Repository
 type = rep.GetContextItemType()
 obj = None
 # Check if type is plausible
-if (type > 0): 
+if (type > 0):
     obj = rep.GetContextObject()
     name = obj.Name  
 

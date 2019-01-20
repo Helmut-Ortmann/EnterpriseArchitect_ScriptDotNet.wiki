@@ -4,10 +4,13 @@ Use the power of
 
 - .NET like C#, F#, VB, C++
 - [Java](Java)
+- Other languages which support Windows COM like
+  - [Python, see examples](Python)
+  - Perl
 
 for your EA Scripting and Querying.
 
-Implement your EA Scripts in .NET or [Java](Java) and make only the glue-code to EA in JScript, VB Script or JavaScript. The minimal EA glue-code is responsible for EA integration and passing the parameters to your target environment (.NET or [Java](Java)).
+Implement your EA Scripts in .NET, [Java](Java), or your preferred language like [Pyton](Python) and make only the glue-code to EA in JScript, VB Script or JavaScript. The minimal EA glue-code is responsible for EA integration and passing the parameters to your target environment (.NET, [Java](Java), [Python](Python), etc.).
 
 ## Benefits
 
@@ -38,6 +41,12 @@ result = RunCommand(myScript.exe, "DoTask1", guid, "", "") ' C# vb script glue-c
 result = RunCommandJava("%EA_SCRIPT_HOME%", "SparxSystems.RepositoryInterface", " ", " "," ", " ") ' Java vb script glue-code
 ```
 
+```vbScript
+' Run Python with the file 'MyPythonFile.py'
+result = runPython("%EA_SCRIPT_HOME%MyPythonFile.py", "MakeSomeThing", "", "", "")
+
+```
+
 **.NET:** See [ScriptCSharp.cs](../blob/master/ScriptCSharp/CSharp/ScriptCSharp.cs)
 
 ```C#
@@ -64,6 +73,24 @@ public void PrintPackage( org.sparx.Package pkg)
             PrintPackage(packages.GetAt(i));
         }
     }
+```
+
+**[Python](Python)**
+
+```python
+# get the first running EA object
+eaApp = win32com.client.Dispatch("EA.App")
+# get the Repository object
+rep = eaApp.Repository
+
+# get context element and its type
+type = rep.GetContextItemType()
+obj = None
+# Check if type is plausible
+if (type > 0): 
+    obj = rep.GetContextObject()
+    name = obj.Name  
+
 ```
 
 ## EA glue-code
@@ -95,7 +122,7 @@ See [Parts, EA VB Scripts](Parts#EA-VB-Scripts)
 
 You can use every language which allows communicating with [Windows COM](https://en.wikipedia.org/wiki/Component_Object_Model) like:
 
-- Python
+- Python, see the [Python Examples](Python)
 - Perl
 
 ### Pro

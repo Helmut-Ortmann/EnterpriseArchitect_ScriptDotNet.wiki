@@ -116,7 +116,8 @@ See [Parts, EA VB Scripts](Parts#EA-VB-Scripts)
 1. [Installation C#](Installation)
 2. [Tutorial C#](Tutorial)
 3. [Java](Java)
-4. Use it for other languages, VB, F#, C++, or?
+4. [Python](Python)
+5. Use it for other languages, VB, F#, C++, or?
 
 ## Other languages
 
